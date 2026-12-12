@@ -95,7 +95,7 @@ export function Hero() {
             <BrowserFrame url={nido.domain} shots={[nido.shots.desktop[0]]} />
           </div>
           <TiltCard className="relative mt-16 w-[88%] rounded-2xl">
-            <BrowserFrame url={michi.domain} shots={[michi.shots.desktop[0]]} priority className="bg-white/95 backdrop-blur-2xl" />
+            <BrowserFrame url={michi.domain} shots={[michi.shots.desktop[0]]} priority className="bg-surface/95 backdrop-blur-2xl" />
           </TiltCard>
         </a>
 

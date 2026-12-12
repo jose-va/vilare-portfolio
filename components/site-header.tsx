@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { ArrowUpRight, Menu } from "lucide-react";
 import { VilareMark } from "@/components/vilare-mark";
+import { ThemeToggle } from "@/components/theme-toggle";
 import { Sheet, SheetContent, SheetTitle, SheetTrigger, SheetClose } from "@/components/ui/sheet";
 import { cn } from "@/lib/utils";
 
@@ -71,7 +72,7 @@ export function SiteHeader() {
                   )}
                 >
                   {active === n.id && (
-                    <span className="absolute inset-0 -z-10 rounded-full bg-white/80 shadow-[inset_0_1px_0_white,0_1px_6px_rgb(16_24_40/0.06)]" />
+                    <span className="absolute inset-0 -z-10 rounded-full bg-surface/80 shadow-[inset_0_1px_0_white,0_1px_6px_rgb(16_24_40/0.06)]" />
                   )}
                   {n.label}
                 </a>
@@ -81,6 +82,7 @@ export function SiteHeader() {
         </nav>
 
         <div className="flex items-center gap-2">
+          <ThemeToggle />
           <a
             href={href("presupuesto")}
             className="hidden items-center gap-1.5 rounded-full bg-foreground px-4 py-2 text-sm font-medium text-background shadow-[0_6px_20px_-6px_rgb(16_24_40/0.5)] transition-transform hover:-translate-y-px sm:inline-flex"
@@ -106,7 +108,7 @@ export function SiteHeader() {
                   {NAV.map((n) => (
                     <li key={n.id}>
                       <SheetClose asChild>
-                        <a href={href(n.id)} className="block rounded-xl px-3 py-3 text-lg font-medium hover:bg-white/70">
+                        <a href={href(n.id)} className="block rounded-xl px-3 py-3 text-lg font-medium hover:bg-surface/70">
                           {n.label}
                         </a>
                       </SheetClose>

@@ -14,9 +14,9 @@ export function Contact() {
   const links = LINKS.filter((l) => l.href);
 
   return (
-    <section id="contacto" className="mx-auto max-w-6xl scroll-mt-24 px-5 py-24 sm:px-8 sm:py-32">
+    <section id="contacto" className="mx-auto max-w-6xl px-5 py-24 sm:px-8 sm:py-32">
       <Reveal>
-        <div className="glass-strong relative overflow-hidden rounded-[2.5rem] px-6 py-14 text-center sm:px-12 sm:py-20">
+        <div className="cta-panel relative overflow-hidden rounded-[2.5rem] px-6 py-14 text-center sm:px-12 sm:py-20">
           <div
             aria-hidden="true"
             className="absolute -top-40 left-1/2 size-[36rem] -translate-x-1/2 rounded-full bg-[radial-gradient(circle,oklch(0.86_0.08_235/0.55),transparent_65%)] blur-3xl"
@@ -67,7 +67,7 @@ export function Contact() {
                       rel="noopener noreferrer"
                       className="glass group flex items-center gap-3 rounded-2xl p-4 transition-transform hover:-translate-y-0.5"
                     >
-                      <span className="inline-flex size-10 items-center justify-center rounded-xl bg-white/80">
+                      <span className="inline-flex size-10 items-center justify-center rounded-xl bg-surface/80">
                         <Icon className="size-4" aria-hidden="true" />
                       </span>
                       <span className="min-w-0 flex-1">

@@ -9,7 +9,7 @@ function Timeline({ title, icon: Icon, items }: { title: string; icon: typeof Br
   return (
     <div>
       <h3 className="flex items-center gap-2.5 text-sm font-medium">
-        <span className="inline-flex size-8 items-center justify-center rounded-xl bg-white/80 shadow-[inset_0_1px_0_white,0_2px_8px_rgb(16_24_40/0.06)]">
+        <span className="inline-flex size-8 items-center justify-center rounded-xl bg-surface/80 shadow-[inset_0_1px_0_white,0_2px_8px_rgb(16_24_40/0.06)]">
           <Icon className="size-4" aria-hidden="true" />
         </span>
         {title}
@@ -39,7 +39,7 @@ function Timeline({ title, icon: Icon, items }: { title: string; icon: typeof Br
 
 export function Journey() {
   return (
-    <section id="trayectoria" className="mx-auto max-w-6xl scroll-mt-24 px-5 py-24 sm:px-8 sm:py-32">
+    <section id="trayectoria" className="mx-auto max-w-6xl px-5 py-24 sm:px-8 sm:py-32">
       <Reveal>
         <SectionHeading eyebrow="Trayectoria" title="Formación y" accent="experiencia." />
       </Reveal>

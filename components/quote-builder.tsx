@@ -34,7 +34,7 @@ export function QuoteBuilder() {
   )}&body=${encodeURIComponent(message)}`;
 
   return (
-    <div className="glass-strong relative overflow-hidden rounded-[2rem] p-6 sm:p-10">
+    <div className="cta-panel relative overflow-hidden rounded-[2rem] p-6 sm:p-10">
       <div
         aria-hidden="true"
         className="absolute -top-24 -right-24 size-72 rounded-full bg-[radial-gradient(circle,oklch(0.85_0.08_235/0.6),transparent_70%)] blur-2xl"
@@ -70,14 +70,14 @@ export function QuoteBuilder() {
               onChange={(e) => setBusiness(e.target.value)}
               placeholder="Ej.: Cafetería La Plaza, Granada"
               autoComplete="organization"
-              className="mt-2 h-12 w-full rounded-2xl border border-white/80 bg-white/70 px-4 text-sm shadow-[inset_0_1px_2px_rgb(16_24_40/0.04)] outline-none placeholder:text-muted-foreground/70 focus-visible:ring-3 focus-visible:ring-ring/40"
+              className="mt-2 h-12 w-full rounded-2xl border border-surface/80 bg-surface/70 px-4 text-sm shadow-[inset_0_1px_2px_rgb(16_24_40/0.04)] outline-none placeholder:text-muted-foreground/70 focus-visible:ring-3 focus-visible:ring-ring/40"
             />
           </div>
 
           <ChipGroup legend="¿Qué tipo de web?" options={WEB_TYPES} selected={types} onToggle={(v) => toggle(types, setTypes, v)} />
           <ChipGroup legend="Extras" options={EXTRAS} selected={extras} onToggle={(v) => toggle(extras, setExtras, v)} />
 
-          <div className="rounded-2xl bg-white/55 p-4 font-mono text-xs leading-relaxed whitespace-pre-line text-muted-foreground shadow-[inset_0_0_0_1px_rgb(255_255_255/0.8)]">
+          <div className="rounded-2xl bg-surface/55 p-4 font-mono text-xs leading-relaxed whitespace-pre-line text-muted-foreground shadow-[inset_0_0_0_1px_rgb(255_255_255/0.8)]">
             <span className="sr-only">Vista previa del mensaje: </span>
             {message}
           </div>
@@ -135,7 +135,7 @@ function ChipGroup({
                 "inline-flex items-center gap-1.5 rounded-full border px-3.5 py-2 text-sm transition-all outline-none focus-visible:ring-3 focus-visible:ring-ring/40",
                 on
                   ? "border-foreground bg-foreground text-background shadow-sm"
-                  : "border-white/80 bg-white/60 text-foreground/80 hover:bg-white",
+                  : "border-surface/80 bg-surface/60 text-foreground/80 hover:bg-surface",
               )}
             >
               {on && <Check className="size-3.5" aria-hidden="true" />}

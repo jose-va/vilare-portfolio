@@ -15,7 +15,7 @@ const TOOL_ICONS = { Canva: Palette, Photoroom: Wand2, CapCut: Clapperboard } as
 
 export function Services() {
   return (
-    <section id="servicios" className="relative scroll-mt-24 py-24 sm:py-32">
+    <section id="servicios" className="relative py-24 sm:py-32">
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
         <Reveal>
           <SectionHeading
@@ -32,7 +32,7 @@ export function Services() {
             return (
               <Reveal key={s.title} delay={i * 0.06}>
                 <div className="glass edge-light group h-full rounded-3xl p-6 transition-transform duration-500 hover:-translate-y-1">
-                  <span className="inline-flex size-11 items-center justify-center rounded-2xl bg-white/80 shadow-[inset_0_1px_0_white,0_4px_14px_-4px_rgb(16_24_40/0.12)]">
+                  <span className="inline-flex size-11 items-center justify-center rounded-2xl bg-surface/80 shadow-[inset_0_1px_0_white,0_4px_14px_-4px_rgb(16_24_40/0.12)]">
                     <Icon className="size-5 text-foreground/80" aria-hidden="true" />
                   </span>
                   <h3 className="mt-5 text-lg font-semibold tracking-tight">{s.title}</h3>
@@ -56,7 +56,7 @@ export function Services() {
               {CREATIVE_TOOLS.map((t) => {
                 const Icon = TOOL_ICONS[t.name];
                 return (
-                  <li key={t.name} className="rounded-2xl bg-white/55 p-4 shadow-[inset_0_0_0_1px_rgb(255_255_255/0.8)]">
+                  <li key={t.name} className="rounded-2xl bg-surface/55 p-4 shadow-[inset_0_0_0_1px_rgb(255_255_255/0.8)]">
                     <p className="flex items-center gap-2 font-semibold">
                       <Icon className="size-4 text-foreground/70" aria-hidden="true" />
                       {t.name}
@@ -69,7 +69,7 @@ export function Services() {
           </div>
         </Reveal>
 
-        <div id="presupuesto" className="scroll-mt-28 pt-20">
+        <div id="presupuesto" className=" pt-20">
           <Reveal>
             <QuoteBuilder />
           </Reveal>

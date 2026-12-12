@@ -10,7 +10,7 @@ import { cn } from "@/lib/utils";
 
 export function Projects() {
   return (
-    <section id="proyectos" className="mx-auto max-w-6xl scroll-mt-24 px-5 py-24 sm:px-8 sm:py-32">
+    <section id="proyectos" className="mx-auto max-w-6xl px-5 py-24 sm:px-8 sm:py-32">
       <Reveal>
         <SectionHeading
           eyebrow="Proyectos destacados"

@@ -32,7 +32,7 @@ export function BrowserFrame({
           <span className="size-2.5 rounded-full bg-[#ffbd2e]/80" />
           <span className="size-2.5 rounded-full bg-[#28c941]/80" />
         </div>
-        <div className="mx-auto flex max-w-[60%] min-w-0 items-center gap-1.5 truncate rounded-full bg-white/70 px-3 py-1 font-mono text-[11px] text-muted-foreground shadow-[inset_0_0_0_1px_rgb(16_24_40/0.05)]">
+        <div className="mx-auto flex max-w-[60%] min-w-0 items-center gap-1.5 truncate rounded-full bg-surface/70 px-3 py-1 font-mono text-[11px] text-muted-foreground shadow-[inset_0_0_0_1px_rgb(16_24_40/0.05)]">
           <Lock className="size-3 shrink-0" aria-hidden="true" />
           <span className="truncate">{url}</span>
         </div>
