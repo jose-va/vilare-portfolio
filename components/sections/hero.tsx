@@ -25,7 +25,7 @@ export function Hero() {
 
         <Reveal delay={0.08}>
           <h1 className="mt-7 text-[clamp(2.6rem,7vw,5rem)] leading-[0.98] font-semibold tracking-[-0.04em] text-balance">
-            Webs que hacen crecer{" "}
+            Páginas web que hacen crecer{" "}
             <span className="animate-shine bg-[linear-gradient(100deg,var(--foreground)_35%,oklch(0.62_0.11_240)_50%,var(--foreground)_65%)] bg-[length:200%_100%] bg-clip-text pr-1 font-serif font-normal tracking-normal text-transparent italic">tu negocio.</span>
           </h1>
         </Reveal>
@@ -33,8 +33,8 @@ export function Hero() {
         <Reveal delay={0.16}>
           <p className="mt-7 max-w-xl text-lg leading-relaxed text-pretty text-muted-foreground">
             Soy <strong className="font-semibold text-foreground">{PROFILE.fullName}</strong>, desarrollador web full
-            stack. Creo páginas a medida para negocios locales, con reservas, carta digital y todo lo que necesitas para
-            vender más, a un precio asequible.
+            stack. Creo páginas a medida para negocios locales, con reservas, carta digital y todo lo que necesite tu negocio para
+            vender más, a un precio competitivo.
           </p>
         </Reveal>
 

@@ -13,11 +13,14 @@ export function BrowserFrame({
   shots,
   className,
   priority,
+  sizes = "(min-width: 1024px) 760px, 95vw",
 }: {
   url: string;
   shots: Shot[];
   className?: string;
   priority?: boolean;
+  /** Ancho real que ocupa la captura en cada viewport, para que Next elija una versión suficiente. */
+  sizes?: string;
 }) {
   const [index, setIndex] = useState(0);
 
@@ -62,10 +65,11 @@ export function BrowserFrame({
             alt={s.alt}
             fill
             priority={priority && i === 0}
-            sizes="(min-width: 1024px) 760px, 95vw"
+            quality={90}
+            sizes={sizes}
             className={cn(
-              "object-cover object-top transition-all duration-700",
-              i === index ? "scale-100 opacity-100" : "scale-[1.02] opacity-0",
+              "object-cover object-top transition-opacity duration-700",
+              i === index ? "opacity-100" : "opacity-0",
             )}
           />
         ))}
@@ -105,10 +109,6 @@ export function PhoneFrame({
   return (
     <div className={cn("glass-strong rounded-[2.2rem] p-1.5", className)}>
       <div className="relative aspect-[9/19.5] overflow-hidden rounded-[1.8rem] bg-neutral-900">
-        <div
-          aria-hidden="true"
-          className="absolute top-2 left-1/2 z-10 h-4 w-16 -translate-x-1/2 rounded-full bg-black/90"
-        />
         {video ? (
           <video
             ref={ref}
@@ -122,7 +122,7 @@ export function PhoneFrame({
             className="absolute inset-0 size-full object-cover object-top"
           />
         ) : (
-          <Image src={shot.src} alt={shot.alt} fill sizes="240px" className="object-cover object-top" />
+          <Image src={shot.src} alt={shot.alt} fill quality={90} sizes="280px" className="object-cover object-top" />
         )}
       </div>
     </div>

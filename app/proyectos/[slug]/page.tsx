@@ -76,7 +76,7 @@ export default async function ProjectPage({ params }: PageProps<"/proyectos/[slu
           className="absolute inset-[10%] -z-10 rounded-full blur-3xl"
           style={{ background: `radial-gradient(circle, ${p.glow}, transparent 70%)` }}
         />
-        <BrowserFrame url={p.domain} shots={p.shots.desktop} priority />
+        <BrowserFrame url={p.domain} shots={p.shots.desktop} priority sizes="(min-width: 1024px) 1100px, 95vw" />
       </Reveal>
 
       <div className="mt-20 grid gap-12 lg:grid-cols-[1.2fr_0.8fr]">

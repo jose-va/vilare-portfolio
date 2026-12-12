@@ -11,7 +11,7 @@ export function SiteFooter() {
           <span className="font-semibold tracking-tight">vilare</span>
         </Link>
         <p>
-          © 2026 {PROFILE.fullName}. Hecho con Next.js, shadcn/ui y Tailwind CSS.
+          © 2026 {PROFILE.fullName}.
         </p>
       </div>
     </footer>

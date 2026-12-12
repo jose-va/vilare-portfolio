@@ -1,6 +1,23 @@
 # Vilare · Portfolio de Jose Manuel Vilchez Arenas
 
-Portfolio personal hecho con **Next.js**, **shadcn/ui** y **Tailwind CSS**. Modo claro, estilo glassmorphism y luces suaves.
+Portfolio personal hecho con **Next.js**, **shadcn/ui** y **Tailwind CSS**. Minimalista y elegante, estilo glassmorphism, modo claro y con luces suaves.
+
+## Descarga
+
+Opción 1: clonar el repositorio (recomendado).
+
+```bash
+git clone https://github.com/jose-va/vilare-portfolio.git
+cd vilare-portfolio
+```
+
+Opción 2: descargar el ZIP desde GitHub, descomprimirlo, entrar en la carpeta y crear un repositorio propio para tener tu historial de cambios:
+
+```bash
+git init
+git add .
+git commit -m "Primera versión"
+```
 
 ## Arrancar
 
@@ -9,24 +26,10 @@ npm install
 npm run dev
 ```
 
-Abre http://localhost:3000.
-
-## Dónde se cambia cada cosa
-
-- **Todo el contenido** (datos personales, proyectos, servicios, formación, enlaces): `lib/site.ts`.
-- **Capturas y vídeo de los proyectos**: `public/projects/`.
-- **Foto**: `public/images/jose-manuel-vilchez.webp` (hay una versión editada al lado).
-- **CV descargables**: `public/cv/`.
-- **Logo**: `components/vilare-mark.tsx`, `public/brand/` y `app/icon.svg`.
-- **Colores y efecto cristal**: `app/globals.css` (clases `.glass`, `.glass-strong`, variable `--sky-glow`).
+- Abre http://localhost:3000.
 
 ## Estructura
 
 - `/` página principal: portada, proyectos, servicios y presupuesto, sobre mí, trayectoria y contacto.
-- `/proyectos/[slug]` página de cada proyecto (estática).
+- `/proyectos/[slug]` detalle de cada proyecto (estática).
 
-## Pendiente
-
-- Enlaces de InfoJobs y Tecnoempleo (`LINKS` en `lib/site.ts`; si `href` es `null` no se muestran).
-- URL de El Nido cuando esté publicada (`url` del proyecto).
-- Dominio definitivo (`SITE_URL`) y fase de SEO antes de desplegar en Vercel.

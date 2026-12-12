@@ -14,9 +14,9 @@ export function Projects() {
       <Reveal>
         <SectionHeading
           eyebrow="Proyectos destacados"
-          title="Negocios reales,"
-          accent="webs reales."
-          text="Dos restaurantes de Granada que ya confían en mi trabajo. Webs completas, de la base de datos al último detalle visual."
+          title="Negocios locales,"
+          accent="páginas web reales."
+          text="Dos restaurantes de Granada que ya confían en mi trabajo. Páginas web completas, desde la base de datos hasta el último detalle visual."
         />
       </Reveal>
 
@@ -47,7 +47,7 @@ function ProjectFeature({ project: p, reverse, index }: { project: Project; reve
           <PhoneFrame
             shot={p.shots.mobile}
             video={p.shots.video}
-            className="absolute right-0 bottom-0 w-[30%] max-w-[200px] min-w-[110px] rotate-[3deg] transition-transform duration-500 hover:rotate-0"
+            className="absolute right-0 bottom-0 w-[30%] max-w-[200px] min-w-[110px] rotate-[3deg]"
           />
         </div>
       </Reveal>
