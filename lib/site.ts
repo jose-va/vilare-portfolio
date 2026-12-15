@@ -83,8 +83,8 @@ export const PROJECTS: Project[] = [
     summary:
       "Solución real para digitalizar la gestión de un bar de sushi: reservas, carta y administración, todo en un mismo sitio.",
     description: [
-      "Michi Sushi es sushi bar junto al campus universitario de Cartuja, en Granada. El objetivo era sustituir las reservas por teléfono y digitalizar la carta en una plataforma propia que pudieran gestionar sin depender de nadie.",
-      "El front-end está hecho con Next.js y se comunica con una API REST en Java y Spring Boot sobre MongoDB. Usa renderizado estático, híbrido y granular para que la web cargue rápido y posicione bien en Google.",
+      "Michi Sushi es bar junto al campus universitario de Cartuja, en Granada. El objetivo era sustituir las reservas por teléfono y digitalizar la carta en una plataforma web propia que pudieran gestionar todo sin depender de nadie.",
+      "El front-end está hecho con Next.js y se comunica con una API REST Spring Boot sobre una base de datos MongoDB. Usa renderizado estático, híbrido y granular para que la web cargue rápido y posicione bien en los resultados de Google.",
     ],
     features: [
       "Reserva de mesa en dos pasos con calendario interactivo, comensales y comprobación de disponibilidad",
@@ -92,7 +92,7 @@ export const PROJECTS: Project[] = [
       "Carta con filtros por categoría y alérgenos, buscador, paginación y favoritos",
       "Inicio de sesión con Google (OAuth 2.0) y perfiles con distintos roles",
       "Panel de administración de reservas y productos, así como notificaciones PWA a los adminitradores",
-      "Integración de Google Cloud: Ubicación con Google Maps y reseñas con Google Places API",
+      "Página «Dónde estamos» integrada Google Maps y reseñas de Google Places (API)",
       "Sincronización de todos los cambios en la carta con Uber Eats API",
     ],
     stack: ["Next.js", "TypeScript", "Tailwind CSS", "shadcn/ui", "Java", "Spring Boot", "MongoDB", "Google OAuth 2.0"],
@@ -108,7 +108,7 @@ export const PROJECTS: Project[] = [
   {
     slug: "el-nido-fusion-food",
     name: "El Nido Fusión Food",
-    tagline: "Web para un restaurante de cocina filipina de fusión",
+    tagline: "Web para un restaurante de cocina filipina",
     status: "development",
     statusLabel: "En desarrollo",
     period: "2026 – actualidad",
@@ -141,7 +141,7 @@ export const PROJECTS: Project[] = [
 export const SERVICES = [
   {
     title: "Tu página web, a medida",
-    text: "Diseño y desarrollo una web propia para tu negocio, adaptada al móvil y lista para posicionar en Google.",
+    text: "Diseño y desarrollo una página web propia para tu negocio, adaptada al móvil y lista para posicionar en los resultados de Google.",
     icon: "layout",
   },
   {
@@ -151,20 +151,20 @@ export const SERVICES = [
   },
   {
     title: "Contenido web que vende",
-    text: "Fotos de producto, vídeos para redes y diseños para tu página web con las mejores tecnologías: Photoroom, Canva y CapCut.",
+    text: "Fotos de producto, vídeos para redes y diseños para tu página web con identidad propia y las mejores tecnologías: Photoroom, Canva y CapCut.",
     icon: "sparkles",
   },
   {
     title: "Publicación y dominio",
-    text: "Me encargo de adquirir dominio, despliegue y SEO básico para que tu web esté en marcha desde el primer día.",
+    text: "Me encargo de adquirir el dominio, desplegarlo y aplicar el SEO básico para que la web esté en marcha desde el primer día.",
     icon: "rocket",
   },
 ] as const;
 
 export const CREATIVE_TOOLS = [
-  { name: "Canva", text: "Carteles, logotipos y posts para redes con tu identidad visual." },
   { name: "Photoroom", text: "Fotos de tus productos con fondo limpio, elegante y profesional, listas para la web." },
-  { name: "CapCut", text: "Vídeos cortos para Instagram y TikTok que enseñan tu negocio." },
+  { name: "Canva", text: "Carteles, logotipos y posts para redes sociales con tu identidad visual." },
+  { name: "CapCut", text: "Vídeos cortos para Instagram y TikTok que enseñan tu página web y tu negocio." },
 ] as const;
 
 export const WEB_TYPES = ["Web de presentación", "Carta digital", "Reservas online"] as const;
@@ -178,8 +178,8 @@ export const EXTRAS = [
 export const STACK = [
   { group: "Front-end", items: ["Next.js", "React", "TypeScript", "Tailwind CSS", "shadcn/ui"] },
   { group: "Back-end", items: ["Java", "Spring Boot", "API REST", "MongoDB", "OAuth 2.0"] },
-  { group: "Despliegue", items: ["Vercel", "GitHub", "SEO", "Google Maps y Places API"] },
-  { group: "IA y flujo", items: ["OpenCode", "LLM", "MCP", "Specification Driven Development"] },
+  { group: "Despliegue", items: ["Vercel", "GitHub", "SEO", "Google Maps API", "Places API"] },
+  { group: "IA y flujo", items: ["OpenCode", "LLM", "MCP", "Specification Driven Development", "CLI"] },
 ] as const;
 
 export const EXPERIENCE = [
@@ -188,7 +188,7 @@ export const EXPERIENCE = [
     org: "Petroprix",
     place: "Martos, Jaén",
     period: "03/2026 – 06/2026",
-    text: "Desarrollé un back-end con Java y Spring Boot, y un front-end con TypeScript y Next.js.",
+    text: "Desarrollé un back-end con Java y Spring Boot, así como un front-end con Next.js y Typescript",
   },
 ] as const;
 
@@ -232,7 +232,7 @@ export const COURSES = [
 
 export const LANGUAGES = [
   { name: "Español", level: "Nativo" },
-  { name: "Inglés", level: "B1 · Cambridge Preliminary English Test" },
+  { name: "Inglés", level: "B1 · Cambridge Preliminary English" },
 ] as const;
 
 export function whatsappUrl(text: string = CONTACT.whatsappText) {

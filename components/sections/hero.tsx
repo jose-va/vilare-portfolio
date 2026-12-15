@@ -1,4 +1,4 @@
-import { ArrowDown, ArrowUpRight, MapPin } from "lucide-react";
+import { ArrowDown, ArrowUpRight, MapPin, Phone } from "lucide-react";
 import { TiltCard } from "@/components/tilt-card";
 import { BrowserFrame } from "@/components/device-frames";
 import { Reveal } from "@/components/reveal";
@@ -33,7 +33,7 @@ export function Hero() {
         <Reveal delay={0.16}>
           <p className="mt-7 max-w-xl text-lg leading-relaxed text-pretty text-muted-foreground">
             Soy <strong className="font-semibold text-foreground">{PROFILE.fullName}</strong>, desarrollador web full
-            stack. Creo páginas a medida para negocios locales, con reservas, carta digital y todo lo que necesite tu negocio para
+            stack. Creo páginas a medida para negocios locales con todo lo que necesite para
             vender más, a un precio competitivo.
           </p>
         </Reveal>
@@ -59,9 +59,6 @@ export function Hero() {
 
         <Reveal delay={0.32}>
           <div className="mt-10 flex flex-wrap items-center gap-x-6 gap-y-3 text-sm text-muted-foreground">
-            <span className="inline-flex items-center gap-1.5">
-              <MapPin className="size-4" /> {PROFILE.location}
-            </span>
             <a
               href="https://www.linkedin.com/in/vilare"
               target="_blank"
@@ -78,9 +75,13 @@ export function Hero() {
             >
               <GitHubIcon className="size-4" /> GitHub
             </a>
-            <a href={`tel:${CONTACT.phoneIntl}`} className="transition-colors hover:text-foreground">
+            <a href={`tel:${CONTACT.phoneIntl}`} className="transition-colors hover:text-foreground flex gap-1.5 items-center">
+              <Phone className="size-3.5" />
               {CONTACT.phoneDisplay}
             </a>
+            <span className="inline-flex items-center gap-1.5">
+              <MapPin className="size-4" /> {PROFILE.location}
+            </span>
           </div>
         </Reveal>
       </div>

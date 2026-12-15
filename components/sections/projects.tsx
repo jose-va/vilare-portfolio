@@ -15,7 +15,7 @@ export function Projects() {
         <SectionHeading
           eyebrow="Proyectos destacados"
           title="Negocios locales,"
-          accent="páginas web reales."
+          accent="páginas web funcionales."
           text="Dos restaurantes de Granada que ya confían en mi trabajo. Páginas web completas, desde la base de datos hasta el último detalle visual."
         />
       </Reveal>
@@ -88,24 +88,24 @@ function ProjectFeature({ project: p, reverse, index }: { project: Project; reve
         </ul>
 
         <div className="mt-8 flex flex-wrap items-center gap-3">
-          <Link
-            href={`/proyectos/${p.slug}`}
-            className="group inline-flex h-11 items-center gap-2 rounded-full bg-foreground px-5 text-sm font-medium text-background transition-transform hover:-translate-y-0.5"
-          >
-            Ver proyecto
-            <ArrowRight className="size-4 transition-transform group-hover:translate-x-0.5" />
-          </Link>
           {p.url && (
             <a
               href={p.url}
               target="_blank"
               rel="noopener noreferrer"
-              className="glass inline-flex h-11 items-center gap-2 rounded-full px-5 text-sm font-medium transition-transform hover:-translate-y-0.5"
+              className="group inline-flex h-11 items-center gap-2 rounded-full bg-foreground px-5 text-sm font-medium text-background transition-transform hover:-translate-y-0.5"
             >
               Visitar web <ArrowUpRight className="size-4" />
               <span className="sr-only">(se abre en una pestaña nueva)</span>
             </a>
           )}
+          <Link
+            href={`/proyectos/${p.slug}`}
+            className="group glass inline-flex h-11 items-center gap-2 rounded-full px-5 text-sm font-medium transition-transform hover:-translate-y-0.5"
+          >
+            Ver proyecto
+            <ArrowRight className="size-4 transition-transform group-hover:translate-x-0.5" />
+          </Link>
           {p.repo && (
             <a
               href={p.repo}

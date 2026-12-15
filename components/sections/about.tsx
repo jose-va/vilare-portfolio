@@ -9,7 +9,7 @@ export function About() {
       <div className="grid gap-12 lg:grid-cols-[1fr_1.15fr] lg:gap-16">
         <div>
           <Reveal>
-            <SectionHeading eyebrow="Sobre mí" title="Código limpio," accent="trato cercano." />
+            <SectionHeading eyebrow="Sobre mí" title="Mi trayectoria"/>
           </Reveal>
           <Reveal delay={0.08}>
             <div className="mt-8 space-y-5 text-lg leading-relaxed text-pretty text-muted-foreground">
@@ -17,10 +17,6 @@ export function About() {
                 Me formé como <strong className="font-medium text-foreground">Técnico Superior en Desarrollo de Aplicaciones Web</strong> en
                 el IES Fernando III de Martos y he trabajado como desarrollador full stack en Petroprix. Me especializo en Java,
                 Spring Boot, TypeScript y Next.js, y construyo páginas web completas: de la API y la base de datos a la interfaz.
-              </p>
-              <p>
-                Firmo mis proyectos como <span className="font-serif text-xl text-foreground italic">Vilare</span>: páginas web que
-                el cliente entiende, puede gestionar y le sirven para vender.
               </p>
             </div>
           </Reveal>
