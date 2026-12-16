@@ -3,7 +3,7 @@
  * cambia un dato en este archivo y se actualiza en toda la web.
  */
 
-export const SITE_URL = "https://vilaredev.es";
+export const SITE_URL = "https://vilare.online";
 
 export const PROFILE = {
   brand: "Vilare",
@@ -14,7 +14,7 @@ export const PROFILE = {
   summary:
     "Desarrollador full stack especializado en Java, Spring Boot, TypeScript y Next.js. Diseño y construyo páginas web para negocios locales: rápidas, funcionales y fáciles de gestionar.",
   aiSummary:
-    "Trabajo con orquestación de agentes siguiendo un flujo guiado por especificaciones (SDD), con OpenCode junto con distintos LLM, Claude CLI, skills personalizadas y conexiones MCP.",
+    "Desarrollo con agentes de IA siguiendo un flujo guiado por especificaciones (SDD): cada funcionalidad pasa por especificación, plan, tareas y tests. Trabajo con OpenCode, Claude Code, distintos LLM, skills propias y conexiones MCP.",
 } as const;
 
 export const CONTACT = {
@@ -62,6 +62,9 @@ export type Project = {
   stack: string[];
   /** Color de la marca del proyecto, solo para el brillo del marco. */
   glow: string;
+  /** Título y descripción para Google. Si faltan, se usan el nombre y el resumen. */
+  seoTitle?: string;
+  seoDescription?: string;
   shots: {
     desktop: { src: string; alt: string }[];
     mobile: { src: string; alt: string };
@@ -72,6 +75,9 @@ export type Project = {
 export const PROJECTS: Project[] = [
   {
     slug: "michi-sushi-granada",
+    seoTitle: "Michi Sushi Granada: web con reservas y carta",
+    seoDescription:
+      "Caso real: la web de Michi Sushi Granada, con reservas online, carta con alérgenos, acceso mediante Google y panel de administración, integración de Google Maps.",
     name: "Michi Sushi Granada",
     tagline: "Plataforma web para un sushi bar de Granada",
     status: "online",
@@ -81,17 +87,17 @@ export const PROJECTS: Project[] = [
     url: "https://michisushigranada.es",
     repo: "https://github.com/jose-va/michi-app",
     summary:
-      "Solución real para digitalizar la gestión de un bar de sushi: reservas, carta y administración, todo en un mismo sitio.",
+      "Web de reservas y carta digital de Michi Sushi Granada, un sushi bar junto al campus de Cartuja, publicada en michisushigranada.es.",
     description: [
-      "Michi Sushi es bar junto al campus universitario de Cartuja, en Granada. El objetivo era sustituir las reservas por teléfono y digitalizar la carta en una plataforma web propia que pudieran gestionar todo sin depender de nadie.",
-      "El front-end está hecho con Next.js y se comunica con una API REST Spring Boot sobre una base de datos MongoDB. Usa renderizado estático, híbrido y granular para que la web cargue rápido y posicione bien en los resultados de Google.",
+      "Michi Sushi Granada es un sushi bar junto al campus universitario de Cartuja, en Granada. Su web sustituye las reservas por teléfono y la carta impresa: los clientes reservan mesa online y consultan la carta con alérgenos, y el equipo gestiona reservas y productos desde su propio panel de administración.",
+      "El front-end está hecho con Next.js, TypeScript, Tailwind CSS y shadcn/ui, y se comunica con una API REST en Java y Spring Boot sobre MongoDB. Los cambios en la carta se sincronizan con Uber Eats a través de su API, y cada reserva genera avisos automáticos por WhatsApp y correo electrónico.",
     ],
     features: [
       "Reserva de mesa en dos pasos con calendario interactivo, comensales y comprobación de disponibilidad",
       "Notificaciones automáticas a los clientes mediante Whatsapp y correo electrónico",
       "Carta con filtros por categoría y alérgenos, buscador, paginación y favoritos",
       "Inicio de sesión con Google (OAuth 2.0) y perfiles con distintos roles",
-      "Panel de administración de reservas y productos, así como notificaciones PWA a los adminitradores",
+      "Panel de administración de reservas y productos, así como notificaciones PWA a los administradores",
       "Página «Dónde estamos» integrada Google Maps y reseñas de Google Places (API)",
       "Sincronización de todos los cambios en la carta con Uber Eats API",
     ],
@@ -107,6 +113,9 @@ export const PROJECTS: Project[] = [
   },
   {
     slug: "el-nido-fusion-food",
+    seoTitle: "El Nido Fusión Food: web para restaurante filipino",
+    seoDescription:
+      "La web de El Nido Fusión Food, restaurante filipino de fusión en el Zaidín (Granada), con carta digital, alérgenos, mapa y reseñas de Google, así como panel de gestión.",
     name: "El Nido Fusión Food",
     tagline: "Web para un restaurante de cocina filipina",
     status: "development",
@@ -116,10 +125,10 @@ export const PROJECTS: Project[] = [
     url: null, // TODO: añadir https://elnidofusionfood.es cuando esté publicada
     repo: null,
     summary:
-      "Plataforma para un restaurante filipino de fusión en el Zaidín (Granada), adaptando la lógica de negocio.",
+      "Web de El Nido Fusión Food, restaurante de cocina filipina de fusión en el Zaidín (Granada), en desarrollo con Next.js y Spring Boot sobre la base técnica de Michi Sushi Granada.",
     description: [
-      "El Nido Fusión Food es un restaurante de cocina filipina de fusión en el Zaidín, Granada. Su página web tiene identidad propia y una lógica de negocio distinta.",
-      "La estoy desarrollando siguiendo un flujo guiado por especificaciones: cada funcionalidad tiene su propia especificación, plan, tareas e implementación, así como validación con tests.",
+      "El Nido Fusión Food es un restaurante de cocina filipina de fusión en el barrio del Zaidín, en Granada. Su web reutiliza la arquitectura de Michi Sushi Granada (Next.js en el front-end y una API REST en Spring Boot), con identidad visual propia en negro y dorado y la lógica de negocio de otro restaurante.",
+      "La desarrollo con un flujo guiado por especificaciones (SDD): cada funcionalidad tiene su especificación, su plan, sus tareas y sus tests con Vitest y Testing Library antes de darse por terminada.",
     ],
     features: [
       "Carta digital con filtros por categorías y alérgenos, buscador, paginación y favoritos",
@@ -140,23 +149,23 @@ export const PROJECTS: Project[] = [
 
 export const SERVICES = [
   {
-    title: "Tu página web, a medida",
-    text: "Diseño y desarrollo una página web propia para tu negocio, adaptada al móvil y lista para posicionar en los resultados de Google.",
+    title: "Página web a medida",
+    text: "Programo cada web desde cero con Next.js, adaptada al móvil y preparada para posicionar en Google desde el primer día.",
     icon: "layout",
   },
   {
-    title: "Digitalización del negocio",
-    text: "Carta digital con filtros por categorías y alérgenos, buscador, paginación y favoritos. Sistema de reserva de mesas y panel de administración para que tú mismo gestiones todo.",
+    title: "Carta digital y reservas online",
+    text: "Carta con filtros por categoría y alérgenos, reserva de mesa con comprobación de disponibilidad y un panel de administración para que cambies tú mismo platos, precios y reservas.",
     icon: "calendar",
   },
   {
-    title: "Contenido web que vende",
-    text: "Fotos de producto, vídeos para redes y diseños para tu página web con identidad propia y las mejores tecnologías: Photoroom, Canva y CapCut.",
+    title: "Fotos, vídeos y diseño",
+    text: "Fotos de producto con Photoroom, vídeos para Instagram y TikTok con CapCut, y carteles y posts con Canva, siempre con la identidad visual de tu negocio.",
     icon: "sparkles",
   },
   {
-    title: "Publicación y dominio",
-    text: "Me encargo de adquirir el dominio, desplegarlo y aplicar el SEO básico para que la web esté en marcha desde el primer día.",
+    title: "Dominio, publicación y SEO básico",
+    text: "Registro el dominio, publico la web en Vercel y configuro el SEO básico (títulos, descripciones y alta en Google) para que esté en marcha desde el primer día.",
     icon: "rocket",
   },
 ] as const;

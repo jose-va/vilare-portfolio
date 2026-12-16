@@ -9,10 +9,12 @@ import { ThemeToggle } from "@/components/theme-toggle";
 import { Sheet, SheetContent, SheetTitle, SheetTrigger, SheetClose } from "@/components/ui/sheet";
 import { cn } from "@/lib/utils";
 
-const NAV = [
+type NavItem = { id: string; label: string; page?: string };
+
+const NAV: NavItem[] = [
   { id: "proyectos", label: "Proyectos" },
   { id: "servicios", label: "Servicios" },
-  { id: "sobre-mi", label: "Sobre mí" },
+  { id: "restaurantes", label: "Restaurantes", page: "/paginas-web-restaurantes" },
   { id: "trayectoria", label: "Trayectoria" },
   { id: "contacto", label: "Contacto" },
 ];
@@ -32,7 +34,7 @@ export function SiteHeader() {
 
   useEffect(() => {
     if (!isHome) return;
-    const sections = NAV.map((n) => document.getElementById(n.id)).filter(Boolean) as HTMLElement[];
+    const sections = NAV.filter((n) => !n.page).map((n) => document.getElementById(n.id)).filter(Boolean) as HTMLElement[];
     const io = new IntersectionObserver(
       (entries) => {
         const visible = entries.filter((e) => e.isIntersecting).sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
@@ -45,6 +47,9 @@ export function SiteHeader() {
   }, [isHome]);
 
   const href = (id: string) => (isHome ? `#${id}` : `/#${id}`);
+  const quoteHref = pathname === "/paginas-web-restaurantes" ? "#presupuesto" : href("presupuesto");
+  const navHref = (n: NavItem) => n.page ?? href(n.id);
+  const isActive = (n: NavItem) => (n.page ? pathname === n.page : active === n.id);
 
   return (
     <header className="fixed inset-x-0 top-0 z-50 px-3 pt-3 sm:px-6 sm:pt-4">
@@ -64,14 +69,14 @@ export function SiteHeader() {
             {NAV.map((n) => (
               <li key={n.id}>
                 <a
-                  href={href(n.id)}
-                  aria-current={active === n.id ? "true" : undefined}
+                  href={navHref(n)}
+                  aria-current={isActive(n) ? (n.page ? "page" : "true") : undefined}
                   className={cn(
                     "relative rounded-full px-3.5 py-2 text-sm text-muted-foreground transition-colors hover:text-foreground",
-                    active === n.id && "text-foreground",
+                    isActive(n) && "text-foreground",
                   )}
                 >
-                  {active === n.id && (
+                  {isActive(n) && (
                     <span className="absolute inset-0 -z-10 rounded-full bg-surface/80 shadow-[inset_0_1px_0_white,0_1px_6px_rgb(16_24_40/0.06)]" />
                   )}
                   {n.label}
@@ -84,7 +89,7 @@ export function SiteHeader() {
         <div className="flex items-center gap-2">
           <ThemeToggle />
           <a
-            href={href("presupuesto")}
+            href={quoteHref}
             className="hidden items-center gap-1.5 rounded-full bg-foreground px-4 py-2 text-sm font-medium text-background shadow-[0_6px_20px_-6px_rgb(16_24_40/0.5)] transition-transform hover:-translate-y-px sm:inline-flex"
           >
             Pide presupuesto
@@ -108,7 +113,7 @@ export function SiteHeader() {
                   {NAV.map((n) => (
                     <li key={n.id}>
                       <SheetClose asChild>
-                        <a href={href(n.id)} className="block rounded-xl px-3 py-3 text-lg font-medium hover:bg-surface/70">
+                        <a href={navHref(n)} className="block rounded-xl px-3 py-3 text-lg font-medium hover:bg-surface/70">
                           {n.label}
                         </a>
                       </SheetClose>
@@ -118,7 +123,7 @@ export function SiteHeader() {
               </nav>
               <SheetClose asChild>
                 <a
-                  href={href("presupuesto")}
+                  href={quoteHref}
                   className="mt-auto inline-flex items-center justify-center gap-1.5 rounded-full bg-foreground px-4 py-3 text-sm font-medium text-background"
                 >
                   Pide presupuesto <ArrowUpRight className="size-3.5" />

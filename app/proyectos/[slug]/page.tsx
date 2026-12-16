@@ -7,6 +7,8 @@ import { Reveal } from "@/components/reveal";
 import { GitHubIcon } from "@/components/brand-icons";
 import { Badge } from "@/components/ui/badge";
 import { PROJECTS } from "@/lib/site";
+import { JsonLd } from "@/components/json-ld";
+import { breadcrumbSchema, projectSchema } from "@/lib/schema";
 
 export function generateStaticParams() {
   return PROJECTS.map((p) => ({ slug: p.slug }));
@@ -16,7 +18,19 @@ export async function generateMetadata({ params }: PageProps<"/proyectos/[slug]"
   const { slug } = await params;
   const p = PROJECTS.find((x) => x.slug === slug);
   if (!p) return {};
-  return { title: `${p.name} · Proyecto`, description: p.summary };
+  return {
+    title: p.seoTitle ?? `${p.name} · Proyecto`,
+    description: p.seoDescription ?? p.summary,
+    alternates: { canonical: `/proyectos/${p.slug}` },
+    openGraph: {
+      type: "website",
+      locale: "es_ES",
+      siteName: "Vilare",
+      url: `/proyectos/${p.slug}`,
+      title: `${p.seoTitle ?? p.name} | Vilare`,
+      description: p.seoDescription ?? p.summary,
+    },
+  };
 }
 
 export default async function ProjectPage({ params }: PageProps<"/proyectos/[slug]">) {
@@ -26,8 +40,20 @@ export default async function ProjectPage({ params }: PageProps<"/proyectos/[slu
   const p = PROJECTS[index];
   const next = PROJECTS[(index + 1) % PROJECTS.length];
 
+  const schema = {
+    "@context": "https://schema.org",
+    "@graph": [
+      projectSchema(p),
+      breadcrumbSchema([
+        { name: "Inicio", path: "/" },
+        { name: p.name, path: `/proyectos/${p.slug}` },
+      ]),
+    ],
+  };
+
   return (
     <article className="mx-auto max-w-6xl px-5 pt-32 pb-24 sm:px-8 sm:pt-40">
+      <JsonLd data={schema} />
       <Reveal>
         <Link
           href="/#proyectos"

@@ -39,7 +39,7 @@ function Timeline({ title, icon: Icon, items }: { title: string; icon: typeof Br
 
 export function Journey() {
   return (
-    <section id="trayectoria" className="mx-auto max-w-6xl px-5 py-24 sm:px-8 sm:py-32">
+    <section className="mx-auto max-w-6xl px-5 py-24 sm:px-8 sm:py-32">
       <Reveal>
         <SectionHeading eyebrow="Trayectoria" title="Formación y" accent="experiencia." />
       </Reveal>

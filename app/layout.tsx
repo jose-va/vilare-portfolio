@@ -8,17 +8,31 @@ import { BackgroundLights } from "@/components/background-lights";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import { TooltipProvider } from "@/components/ui/tooltip";
-import { PROFILE, SITE_URL } from "@/lib/site";
+import { SITE_URL } from "@/lib/site";
 
 // SEO básico. La fase de SEO completa se hará antes del despliegue.
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: `${PROFILE.fullName} · Desarrollador web | Vilare`,
+    default: "Desarrollo web en Granada y Jaén | Vilare",
     template: `%s | Vilare`,
   },
   description:
-    "Portfolio de Jose Manuel Vilchez Arenas (Vilare), desarrollador web full stack en Jaén y Granada. Páginas web para negocios a precio asequible con Next.js y Spring Boot.",
+    "Hago páginas web a medida para negocios de Granada y Jaén: comercios y restaurantes. Carta digital, reservas online, integración de Google Maps y SEO básico.",
+  alternates: { canonical: "/" },
+  applicationName: "Vilare",
+  authors: [{ name: "Jose Manuel Vilchez Arenas", url: SITE_URL }],
+  creator: "Jose Manuel Vilchez Arenas",
+  openGraph: {
+    type: "website",
+    locale: "es_ES",
+    siteName: "Vilare",
+    url: "/",
+    title: "Desarrollo web en Granada y Jaén | Vilare",
+    description:
+      "Páginas web a medida para restaurantes, bares y comercios de Granada y Jaén: carta digital, reservas online, Google Maps y SEO básico.",
+  },
+  twitter: { card: "summary_large_image" },
 };
 
 export const viewport: Viewport = {

@@ -5,7 +5,7 @@ import { CV, LANGUAGES, PROFILE, STACK } from "@/lib/site";
 
 export function About() {
   return (
-    <section id="sobre-mi" className="mx-auto max-w-6xl px-5 py-24 sm:px-8 sm:py-32">
+    <section id="trayectoria" className="mx-auto max-w-6xl px-5 py-24 sm:px-8 sm:py-32">
       <div className="grid gap-12 lg:grid-cols-[1fr_1.15fr] lg:gap-16">
         <div>
           <Reveal>
@@ -14,9 +14,14 @@ export function About() {
           <Reveal delay={0.08}>
             <div className="mt-8 space-y-5 text-lg leading-relaxed text-pretty text-muted-foreground">
               <p>
-                Me formé como <strong className="font-medium text-foreground">Técnico Superior en Desarrollo de Aplicaciones Web</strong> en
-                el IES Fernando III de Martos y he trabajado como desarrollador full stack en Petroprix. Me especializo en Java,
-                Spring Boot, TypeScript y Next.js, y construyo páginas web completas: de la API y la base de datos a la interfaz.
+                Soy <strong className="font-medium text-foreground">Técnico Superior en Desarrollo de Aplicaciones Web (DAW)</strong> por
+                el IES Fernando III de Martos (Jaén) y he trabajado como desarrollador full stack en Petroprix, de marzo a junio de 2026. Programo el
+                back-end con Java y Spring Boot y el front-end con TypeScript, Next.js y Tailwind CSS: construyo la web completa,
+                de la API y la base de datos a la interfaz. Mi primer proyecto en producción es{" "}
+                <a href="https://michisushigranada.es" target="_blank" rel="noopener noreferrer" className="font-medium text-foreground underline decoration-foreground/30 underline-offset-4 hover:decoration-foreground">
+                  michisushigranada.es
+                </a>
+                , la web de reservas y carta digital de un sushi bar de Granada.
               </p>
             </div>
           </Reveal>
