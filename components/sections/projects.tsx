@@ -14,9 +14,9 @@ export function Projects() {
       <Reveal>
         <SectionHeading
           eyebrow="Proyectos destacados"
-          title="Negocios locales,"
-          accent="páginas web funcionales."
-          text="Dos restaurantes de Granada que ya confían en mi trabajo. Páginas web completas, desde la base de datos hasta el último detalle visual."
+          title="Negocios locales, webs"
+          accent="funcionales."
+          text="Dos restaurantes de Granada que ya confían en mi trabajo. Páginas web completas, hasta el último detalle visual."
         />
       </Reveal>
 

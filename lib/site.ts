@@ -14,7 +14,7 @@ export const PROFILE = {
   summary:
     "Desarrollador full stack especializado en Java, Spring Boot, TypeScript y Next.js. Diseño y construyo páginas web para negocios locales: rápidas, funcionales y fáciles de gestionar.",
   aiSummary:
-    "Desarrollo con agentes de IA siguiendo un flujo guiado por especificaciones (SDD): cada funcionalidad pasa por especificación, plan, tareas y tests. Trabajo con OpenCode, Claude Code, distintos LLM, skills propias y conexiones MCP.",
+    "Utilizo agentes, siguiendo un flujo de trabajo guiado por especificaciones (SDD): cada funcionalidad pasa por especificación, plan, tareas e implementación, así como la ejecución de tests. Trabajo con OpenCode junto con distintos LLMs, skills personalizadas y conexiones MCP.",
 } as const;
 
 export const CONTACT = {
@@ -150,22 +150,22 @@ export const PROJECTS: Project[] = [
 export const SERVICES = [
   {
     title: "Página web a medida",
-    text: "Programo cada web desde cero con Next.js, adaptada al móvil y preparada para posicionar en Google desde el primer día.",
+    text: "Programo cada web desde cero, adaptada al móvil y preparada para posicionar en Google desde el primer día.",
     icon: "layout",
   },
   {
     title: "Carta digital y reservas online",
-    text: "Carta con filtros por categoría y alérgenos, reserva de mesa con comprobación de disponibilidad y un panel de administración para que cambies tú mismo platos, precios y reservas.",
+    text: "Carta con navegación, reserva de mesa con comprobación de disponibilidad y un panel de administración para que cambies tú mismo platos, precios y reservas.",
     icon: "calendar",
   },
   {
     title: "Fotos, vídeos y diseño",
-    text: "Fotos de producto con Photoroom, vídeos para Instagram y TikTok con CapCut, y carteles y posts con Canva, siempre con la identidad visual de tu negocio.",
+    text: "Edición de fotos con Photoroom para la web, vídeos para redes sociales con CapCut, así como carteles y posts con Canva, siempre con la identidad visual de tu negocio.",
     icon: "sparkles",
   },
   {
     title: "Dominio, publicación y SEO básico",
-    text: "Registro el dominio, publico la web en Vercel y configuro el SEO básico (títulos, descripciones y alta en Google) para que esté en marcha desde el primer día.",
+    text: "Registro el dominio, publico la web y configuro el SEO básico (títulos, descripciones y alta en Google Search Console)",
     icon: "rocket",
   },
 ] as const;
@@ -180,15 +180,14 @@ export const WEB_TYPES = ["Web de presentación", "Carta digital", "Reservas onl
 
 export const EXTRAS = [
   "Inicio de sesión con Google",
-  "Sistema de reservas",
-  "Notificaciones por móvil y correo electrónico",
+  "Notificaciones PWA y correo electrónico",
 ] as const;
 
 export const STACK = [
   { group: "Front-end", items: ["Next.js", "React", "TypeScript", "Tailwind CSS", "shadcn/ui"] },
   { group: "Back-end", items: ["Java", "Spring Boot", "API REST", "MongoDB", "OAuth 2.0"] },
   { group: "Despliegue", items: ["Vercel", "GitHub", "SEO", "Google Maps API", "Places API"] },
-  { group: "IA y flujo", items: ["OpenCode", "LLM", "MCP", "Specification Driven Development", "CLI"] },
+  { group: "IA y flujo", items: ["OpenCode", "MCP", "SDD", "CLI", "Claude "] },
 ] as const;
 
 export const EXPERIENCE = [
@@ -223,7 +222,7 @@ export const COURSES = [
     title: "Iniciación al desarrollo con IA",
     org: "BIG school",
     period: "10/2026",
-    text: "Orquestación de agentes siguiendo un flujo guiado por especificaciones (SDD), creación de nuevas skills y conexiones MCP.",
+    text: "Orquestación de agentes siguiendo un flujo guiado por especificaciones (SDD), creación de nuevas skills.",
   },
   {
     title: "Next.js: el framework de React",
@@ -232,10 +231,10 @@ export const COURSES = [
     text: "Renderizado estático, híbrido y granular, pensado para SEO, CMS y e-commerce.",
   },
   {
-    title: "shadcn/ui: componentes personalizables",
+    title: "shadcn/ui: components",
     org: "Fernando Herrera",
     period: "04/2026",
-    text: "Interfaces modernas con una librería de componentes personalizables y lista para producción.",
+    text: "Interfaces modernas con una librería de componentes personalizables y listos para producción.",
   },
 ] as const;
 

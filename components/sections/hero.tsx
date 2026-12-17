@@ -25,16 +25,16 @@ export function Hero() {
 
         <Reveal delay={0.08}>
           <h1 className="mt-7 text-[clamp(2.4rem,6vw,4.25rem)] leading-[1] font-semibold tracking-[-0.04em] text-balance">
-            Páginas web en Granada y Jaén que hacen crecer{" "}
+            Páginas web que hacen crecer{" "}
             <span className="animate-shine bg-[linear-gradient(100deg,var(--foreground)_35%,oklch(0.62_0.11_240)_50%,var(--foreground)_65%)] bg-[length:200%_100%] bg-clip-text pr-1 font-serif font-normal tracking-normal text-transparent italic">tu negocio.</span>
           </h1>
         </Reveal>
 
         <Reveal delay={0.16}>
           <p className="mt-7 max-w-xl text-lg leading-relaxed text-pretty text-muted-foreground">
-            Soy <strong className="font-semibold text-foreground">Jose Manuel Vilchez Arenas (Vilare)</strong>, desarrollador
-            web full stack en Granada y Jaén. Hago páginas web a medida para comercios y restaurantes: carta
-            digital con alérgenos, reservas online, Google Maps y webs rápidas preparadas para posicionar en Google, a un precio asequible.
+            Soy <strong className="font-semibold text-foreground">Jose Manuel</strong>, desarrollador
+            web full stack. Hago páginas webs a medida para comercios y restaurantes: carta
+            digital con navegación, sistema de reservas online, webs rápidas preparadas para posicionar en Google, a un precio competitivo.
           </p>
         </Reveal>
 

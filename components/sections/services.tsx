@@ -23,7 +23,7 @@ export function Services() {
             eyebrow="Para negocios"
             title="Páginas web para negocios de Granada y Jaén,"
             accent="a un precio asequible."
-            text="Hago la página web de tu negocio y el contenido para darlo a conocer. Trabajo con comercios y restaurantes de Granada y Jaén, y programo cada web a medida con Next.js, sin plantillas genéricas."
+            text="Hago la página web de tu negocio y el contenido para darlo a conocer. Trabajo con comercios y restaurantes de Granada y Jaén, desarrollo cada web a medida sin plantillas genéricas."
           />
         </Reveal>
 
@@ -63,31 +63,7 @@ export function Services() {
           </Link>
         </Reveal>
 
-        <Reveal className="mt-4">
-          <div className="glass grid gap-6 rounded-3xl p-6 sm:p-8 lg:grid-cols-[0.9fr_2fr] lg:items-center">
-            <div>
-              <p className="font-mono text-[11px] tracking-[0.22em] text-muted-foreground uppercase">Publicidad para tu comercio</p>
-              <p className="mt-3 text-2xl font-semibold tracking-tight text-balance">
-                Herramientas modernas para que tu negocio{" "}
-                <span className="font-serif font-normal italic">luzca</span>.
-              </p>
-            </div>
-            <ul className="grid gap-3 sm:grid-cols-3">
-              {CREATIVE_TOOLS.map((t) => {
-                const Icon = TOOL_ICONS[t.name];
-                return (
-                  <li key={t.name} className="rounded-2xl bg-surface/55 p-4 shadow-[inset_0_0_0_1px_rgb(255_255_255/0.8)]">
-                    <p className="flex items-center gap-2 font-semibold">
-                      <Icon className="size-4 text-foreground/70" aria-hidden="true" />
-                      {t.name}
-                    </p>
-                    <p className="mt-1.5 text-sm leading-relaxed text-muted-foreground">{t.text}</p>
-                  </li>
-                );
-              })}
-            </ul>
-          </div>
-        </Reveal>
+        
 
         <div id="presupuesto" className=" pt-20">
           <Reveal>

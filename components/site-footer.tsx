@@ -11,7 +11,7 @@ export function SiteFooter() {
           <span className="font-semibold tracking-tight">vilare</span>
         </Link>
         <p>
-          © 2026 {PROFILE.fullName}.
+          © 2026 Vilare.
         </p>
       </div>
     </footer>

@@ -14,10 +14,10 @@ export function About() {
           <Reveal delay={0.08}>
             <div className="mt-8 space-y-5 text-lg leading-relaxed text-pretty text-muted-foreground">
               <p>
-                Soy <strong className="font-medium text-foreground">Técnico Superior en Desarrollo de Aplicaciones Web (DAW)</strong> por
-                el IES Fernando III de Martos (Jaén) y he trabajado como desarrollador full stack en Petroprix, de marzo a junio de 2026. Programo el
-                back-end con Java y Spring Boot y el front-end con TypeScript, Next.js y Tailwind CSS: construyo la web completa,
-                de la API y la base de datos a la interfaz. Mi primer proyecto en producción es{" "}
+                Soy <strong className="font-medium text-foreground">Técnico Superior en Desarrollo de Aplicaciones Web </strong>
+                y he trabajado como desarrollador full stack en Petroprix. Programo el
+                back-end con Java y Spring Boot y el front-end con TypeScript y Next.js: construyo la web completa,
+                desde la API hasta la interfaz. Mi primer proyecto en producción es{" "}
                 <a href="https://michisushigranada.es" target="_blank" rel="noopener noreferrer" className="font-medium text-foreground underline decoration-foreground/30 underline-offset-4 hover:decoration-foreground">
                   michisushigranada.es
                 </a>
