@@ -27,11 +27,6 @@ export default function ContactoPage() {
       <JsonLd data={contactPageSchema()} />
       <div className="pt-12 sm:pt-16">
         <Contact headingAs="h1" />
-        <section id="presupuesto" className="mx-auto max-w-6xl px-5 pb-24 sm:px-8 sm:pb-32">
-          <Reveal>
-            <QuoteBuilder />
-          </Reveal>
-        </section>
       </div>
     </>
   );
