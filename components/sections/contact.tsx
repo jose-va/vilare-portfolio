@@ -10,8 +10,9 @@ const LINK_ICONS: Record<string, ComponentType<{ className?: string }>> = {
   GitHub: GitHubIcon,
 };
 
-export function Contact() {
+export function Contact({ headingAs = "h2" }: { headingAs?: "h1" | "h2" } = {}) {
   const links = LINKS.filter((l) => l.href);
+  const Heading = headingAs;
 
   return (
     <section id="contacto" className="mx-auto max-w-6xl px-5 py-24 sm:px-8 sm:py-32">
@@ -23,9 +24,9 @@ export function Contact() {
           />
           <div className="relative">
             <p className="font-mono text-[11px] tracking-[0.22em] text-muted-foreground uppercase">Contacto</p>
-            <h2 className="mx-auto mt-4 max-w-3xl text-4xl font-semibold tracking-tight text-balance sm:text-6xl">
+            <Heading className="mx-auto mt-4 max-w-3xl text-4xl font-semibold tracking-tight text-balance sm:text-6xl">
               ¿Hablamos de tu <span className="font-serif font-normal italic">próxima web</span>?
-            </h2>
+            </Heading>
             <p className="mx-auto mt-5 max-w-xl text-lg text-muted-foreground">
               Para clientes, empresas o reclutadores. Escríbeme por donde te resulte más cómodo.
             </p>

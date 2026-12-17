@@ -10,9 +10,12 @@ export function SiteFooter() {
           <VilareMark className="h-5 w-auto" />
           <span className="font-semibold tracking-tight">vilare</span>
         </Link>
-        <p>
-          © 2026 Vilare.
-        </p>
+        <div className="flex items-center gap-5">
+          <Link href="/contacto" className="transition-colors hover:text-foreground">
+            Contacto
+          </Link>
+          <p>© 2026 Vilare.</p>
+        </div>
       </div>
     </footer>
   );

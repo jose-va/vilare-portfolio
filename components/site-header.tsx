@@ -16,7 +16,7 @@ const NAV: NavItem[] = [
   { id: "servicios", label: "Servicios" },
   { id: "restaurantes", label: "Restaurantes", page: "/paginas-web-restaurantes" },
   { id: "trayectoria", label: "Trayectoria" },
-  { id: "contacto", label: "Contacto" },
+  { id: "contacto", label: "Contacto", page: "/contacto" },
 ];
 
 export function SiteHeader() {
@@ -47,7 +47,7 @@ export function SiteHeader() {
   }, [isHome]);
 
   const href = (id: string) => (isHome ? `#${id}` : `/#${id}`);
-  const quoteHref = pathname === "/paginas-web-restaurantes" ? "#presupuesto" : href("presupuesto");
+  const quoteHref = pathname === "/paginas-web-restaurantes" || pathname === "/contacto" ? "#presupuesto" : href("presupuesto");
   const navHref = (n: NavItem) => n.page ?? href(n.id);
   const isActive = (n: NavItem) => (n.page ? pathname === n.page : active === n.id);
 

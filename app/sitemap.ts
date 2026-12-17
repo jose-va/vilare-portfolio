@@ -6,6 +6,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     { url: SITE_URL },
     { url: `${SITE_URL}/paginas-web-restaurantes` },
+    { url: `${SITE_URL}/contacto` },
     ...PROJECTS.map((p) => ({ url: `${SITE_URL}/proyectos/${p.slug}` })),
   ];
 }

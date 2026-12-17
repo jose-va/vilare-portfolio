@@ -117,3 +117,27 @@ export function homeSchema() {
     "@graph": [websiteSchema(), personSchema(), serviceSchema(), ...PROJECTS.map(projectSchema)],
   };
 }
+
+/** Página dedicada de contacto. */
+export function contactPageSchema() {
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "ContactPage",
+        "@id": `${SITE_URL}/contacto#webpage`,
+        url: `${SITE_URL}/contacto`,
+        name: "Contacto | Vilare",
+        description:
+          "Contacta con Vilare por WhatsApp, teléfono o correo para proyectos web en Granada y Jaén, o pide presupuesto a medida.",
+        inLanguage: "es-ES",
+        isPartOf: { "@id": WEBSITE_ID },
+        mainEntity: { "@id": PERSON_ID },
+      },
+      breadcrumbSchema([
+        { name: "Inicio", path: "/" },
+        { name: "Contacto", path: "/contacto" },
+      ]),
+    ],
+  };
+}
